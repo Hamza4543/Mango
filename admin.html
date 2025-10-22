@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة الإدارة - MANGO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">لوحة تحكم MANGO 🧡</div>
+  </header>
+
+  <section class="admin">
+    <h2>إضافة منتج جديد</h2>
+    <form id="productForm">
+      <input type="text" id="productName" placeholder="اسم المنتج" required>
+      <input type="number" id="productPrice" placeholder="السعر" required>
+      <input type="text" id="productImage" placeholder="رابط الصورة" required>
+      <button type="submit" class="btn">إضافة المنتج</button>
+    </form>
+
+    <h2>الطلبات</h2>
+    <div id="orders">
+      <p>لا توجد طلبات بعد.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MANGO. لوحة الإدارة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
